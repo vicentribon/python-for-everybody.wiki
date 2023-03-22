@@ -43,8 +43,6 @@ Devido a falta de expressões matemáticas em nossos teclados, nós utilizamos a
 
 
 ## Examples of Numeric Expressions
-    
-![image](https://user-images.githubusercontent.com/71404035/227053814-53f87f3c-6bf1-41bf-b799-4e9913c7931e.png)
 
 ![image](https://user-images.githubusercontent.com/71404035/227053829-0a32fc8d-05f4-4a7b-a191-30f5de8e59af.png)
 
@@ -72,20 +70,20 @@ _**! NOTA IMPORTANTE: Se colocassemos os números entre aspas (Ex: "4"), ele iri
 Números tem dois tipos primários de divisão:
   
   
-## Integers
+### Integers
 São números inteiros, sejam eles positivos ou negativos.
 
 **Ex:** -14, -2, 0, 1, 100, 401233.
 
 
-## Floating Point Numbers
+### Floating Point Numbers
 Números de casa decimais.
 
 **Ex:** -2.5, 0.0, 98.6, 14.0
 _**! NOTA IMPORTANTE: Perceba que não é utilizado "," para dividir as casa decimais e sim ".", caso utilize uma virgúla o python não vai reconhecer o número como um número tipo "float".**_
 
 
-## Conversions "Types"
+### Conversions "Types"
 Você consegue controlar o tipo da variável quando inserido o tipo de váriavel antes do valor.
 
 **Ex**: f = float (i)

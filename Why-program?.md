@@ -28,12 +28,7 @@ R: The Python interpreter, "A".
 
 ## Exercise 5: What is wrong with the following code:
 
->>> primt 'Hello world!'
-File "<stdin>", line 1
-  primt 'Hello world!'
-                     ^
-SyntaxError: invalid syntax
->>>
+![image](https://user-images.githubusercontent.com/71404035/227050693-88079965-4f8d-4e2d-8761-3b1af43e1503.png)
 
 
 The mistake is in the syntaxe of the command "print" but in this code it is written as "primt".

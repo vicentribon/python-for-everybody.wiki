@@ -1,7 +1,7 @@
 # Loops and Iterations
 
 ## Updating variables
-Um pad~roa comum que é bastante utilizado em atribuição de definições é quando uma variável é atualizada, em outras palavras, um novo valor da váriavel irá depender do valor antigo.
+Um padrão comum que é bastante utilizado em atribuição de definições é quando uma variável é atualizada, em outras palavras, um novo valor da váriavel irá depender do valor antigo.
 
 ![image](https://user-images.githubusercontent.com/71404035/227939755-bb25bd05-5395-4184-9b1c-936f7e4f6239.png)
 

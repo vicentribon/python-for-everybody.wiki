@@ -36,6 +36,7 @@ O corpo do loop deve alterar o valor de uma ou mais variáveis para que, eventua
 ## Infinite loops
 Uma fonta infinita de diversão para os programadores é a indicação de como usar um shampoo, pois elas normalmente dizem: 
 * Ensaboe, enxágue, repita.
+
 Essas intruções na programação causaria um ciclo infinito durante a execução dessa declaração, pois ela não indica em nenhuma etapa que você deve parar.
 
 No caso do `countdown`, podemos provar que um llop termina, pois sabemos que o valor de "n" é finito e que podemos ver o valor de "n" ficar menor toda vez que o loop é executado e que eventualmente chegará a "0". Algumas vezes não sabemos se é hora de parar um loop até que você chegue na metade de sua operação, nesses casos podemos escrever um loop infinito de propósito e usar a expressão`break` para sair do loop.

@@ -25,7 +25,11 @@ A razão do erro "IndexError" é que  não há uma letra em "banana" com o index
 
 
 ## Traversal through a string with a loop
-Várias códigos envolvem processar uma string letra por letra, normalmente pelo começo, selecionando uma por turno e fazendo algo com o caracter e continuar até o fim da string. Esse padrão de processamento é chamado de "traversal". Olhe uma maneira de escrever um utilzando um loop `while`:
+Várias códigos envolvem processar uma string letra por letra (processo chamado de Traversal onde todos os dados são acessados), normalmente pelo começo, selecionando uma por turno e fazendo algo com o caractere e continuar até o fim da string. Olhe uma maneira de escrever um utilizando um loop `while`:
+
+![image](https://user-images.githubusercontent.com/71404035/230112506-77f16a90-86a1-41b2-8e67-0eef40730a83.png)
+
+Este loop atravessa a string e mostra cada letra na linha durante seu ciclo. A condição do loop é que se `index > len(fruit)`, então quando o `index` é é igual a extensão da string a condição é falsa e o "corpo" do loop não é executado.
 
 
 

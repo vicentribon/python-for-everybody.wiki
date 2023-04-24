@@ -113,7 +113,7 @@ Embora isso possa parecer um ponto delicado, o comportamento de curto-circuito l
 
 ![image](https://user-images.githubusercontent.com/71404035/227055847-8107fdc5-727d-4a2a-b594-ef5aea27b1dd.png)
  
-O terceiro cálculo falhou porque o Python estava avaliando (x/y) e y era zero, o que causa um erro de tempo de execução. Mas o primeiro e o segundo exemplos não falharam porque no primeiro cálculo y era diferente de zero e no segundo a primeira parte dessas expressões "x >= 2" avaliada como False então o "(x/y)" nunca foi executado devido a a regra do curto-circuito e não houve erro.
+O segundo cálculo falhou porque o Python estava avaliando (x/y) e y era zero, o que causa um erro de tempo de execução. Mas o primeiro e o segundo exemplos não falharam porque no primeiro cálculo y era diferente de zero e no segundo a primeira parte dessas expressões "x >= 2" avaliada como False então o "(x/y)" nunca foi executado devido a a regra do curto-circuito e não houve erro.
 
 **Ex:**
 

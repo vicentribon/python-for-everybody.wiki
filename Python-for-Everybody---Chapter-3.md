@@ -24,7 +24,7 @@ Nós nomeamos variáveis para nos ajudar a lembrar o que queremos armazenar
 
 
 ## Assignment Statements
-Para atribuir um valor há uma variável utilizamos o sinal "=". Uma declaração de cessão consiste em uam expressão no lado direito e uma variável para armazenar o valor do resultado.
+Para atribuir um valor há uma variável utilizamos o sinal "=". Uma declaração de cessão consiste em uma expressão no lado direito e uma variável para armazenar o valor do resultado.
 
 A varíavel nada mais é do que um espaço alocado na memória para armazenar um valor, o mesmo pode ser atualizado removendo o antigo valor por um novo.
 

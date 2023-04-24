@@ -1,7 +1,7 @@
 # Conditional Execution
 
 ## Boolean expressions
-Uma expressão booleana é uma expressão de True (verdadeiro) ou False (falso), um exemplo é utilizando o sinal "==" para comparar dois número se eles são iguais ou não:
+Uma expressão booleana é uma expressão de True (verdadeiro) ou False (falso), um exemplo é utilizando o sinal "==" para comparar dois números se eles são iguais ou não:
 
 **Ex:**
 

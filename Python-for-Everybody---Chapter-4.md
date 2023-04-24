@@ -35,7 +35,7 @@ Apesar desses operadores seram familiares, em Python eles são simbolos diferent
 * (x >= y)       --->       'x é maior ou igual a y'
 * (x <= y)       --->       'x é menor ou igual a y'
 * (x is y)       --->       'x é igual a y'
-* (x is not y)   --->       'x é igual a y'
+* (x is not y)   --->       'x não é igual a y'
 
 
 ## Logical Operators

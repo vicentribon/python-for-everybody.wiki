@@ -1,4 +1,4 @@
-# Why Progam?
+# Why Program?
 Pois os computadores foram criados para nos auxiliar e fazer coisas por nós! Mas para isso precisamos falar a lingua deles e descrever o que queremos que seja feito. Para os usuários é mais fácil, pois as opções já são inseridas (no front-end) de maneira que eles apenas escolhem e o programa reconhece a opção escolhida (a estratura e código por trás está no back-end). A cada dia que se passa a programação ajuda mais e mais o mundo facilitando e resolvendo problemas e diminuindo o tempo de execução de tarefas.
 
 
